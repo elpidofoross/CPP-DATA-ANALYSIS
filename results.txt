@@ -1,0 +1,57 @@
+DATA ANALYSIS RESULTS
+=====================
+
+Input file: dataset.csv
+Original rows: 10000
+Removed rows: 0
+Kept rows: 10000
+
+Correlation (Age in Company (Years) vs Salary): -0.000553
+
+Per-column statistics:
+----------------------
+Emp ID
+  mean:     554498.615500
+  median:   555475.000000
+  variance: 67208582680.596558
+
+Age in Yrs.
+  mean:     40.477391
+  median:   40.405000
+  variance: 126.532477
+
+Weight in Kgs.
+  mean:     60.217600
+  median:   57.000000
+  variance: 191.639814
+
+Year of Joining
+  mean:     2007.368100
+  median:   2010.000000
+  variance: 73.692772
+
+Month of Joining
+  mean:     6.456000
+  median:   6.000000
+  variance: 11.707835
+
+Day of Joining
+  mean:     15.630400
+  median:   16.000000
+  variance: 76.084004
+
+Age in Company (Years)
+  mean:     9.716259
+  median:   7.225000
+  variance: 73.584243
+
+Salary
+  mean:     119169.449700
+  median:   118632.000000
+  variance: 2106055740.208688
+
+Zip
+  mean:     49385.605600
+  median:   48346.500000
+  variance: 758106602.823733
+

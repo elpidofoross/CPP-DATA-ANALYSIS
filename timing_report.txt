@@ -1,0 +1,7 @@
+TIMING REPORT (milliseconds)
+============================
+
+Load:    119 ms
+Clean:   1 ms
+Compute: 4 ms
+Export:  0 ms
